@@ -2,11 +2,11 @@ generator client {
   provider = "prisma-client-js"
 }
 
-datasource db {
-  provider  = "postgresql"
-  url       = env("DATABASE_URL")
-  directUrl = env("DIRECT_URL")    // Bu satırı ekledik reisim
-}
+datasource db{
+  provider ="postgresql"
+  url = env("DATABASE_URL")
+  directUrl=env("DIRECT_URL)
+  }
 
 model Admin {
   id        String   @id @default(uuid())
